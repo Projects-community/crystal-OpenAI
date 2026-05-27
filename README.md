@@ -1,5 +1,5 @@
 
-# OpenAI
+# Crystal-OpenAI
 
 <img width="2000" height="800" alt="Cover OpenAI - white@2x" src="https://github.com/user-attachments/assets/a09710ea-ad67-4840-b803-3eb881e6a712" />
 
